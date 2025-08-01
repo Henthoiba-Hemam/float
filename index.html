@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Float</title>
+  <style>
+    .box {
+      width: 150px;
+      height: 150px;
+      padding: 10px;
+      color: white;
+      font-weight: bold;
+    }
+
+    .left-box {
+      float: left;
+      background-color: teal;
+    }
+
+    .right-box {
+      float: right;
+      background-color: crimson;
+    }
+
+    .clear-both {
+      clear: both;
+      background-color: gray;
+      padding: 10px;
+      margin-top: 20px;
+      color: rgb(247, 246, 247);
+    }
+  </style>
+</head>
+<body>
+
+  <div class="box left-box">Left Box</div>
+  <div class="box right-box">Right Box</div>
+
+  <p class="clear-both">
+    This paragraph appears below both floated boxes using <code>clear: both</code>.
+  </p>
+
+</body>
+</html>
